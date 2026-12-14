@@ -1,16 +1,16 @@
 # Blender 模型作品集
 
-五件三维作品，涵盖产品结构、运动演示和角色造型。点击封面打开长边 3840 像素的原图。
+五件三维作品，涵盖产品结构、运动演示和角色造型。封面长边均为 3840 像素。
 
 ## 已实现的模型
 
 | 模型 | 展示内容 | 高清渲染图 |
 | :--- | :--- | :--- |
-| [拓竹 P2S Combo](models/P2S/) | 四卷耗材、控制屏与打印路径 | [查看原图](models/P2S/cover.jpg?raw=true) |
-| [西昊 S300 电竞椅](models/S300/) | 分区椅背、底盘与脚轮 | [查看原图](models/S300/cover.jpg?raw=true) |
-| [Apex 带显示副屏的机械键盘](models/Apex/) | 宽屏、旋钮与金属外壳 | [查看原图](models/Apex/cover.jpg?raw=true) |
-| [泡泡玛特 DIMOO 小米](models/Remy/) | 厨师造型与迷你搭档 | [查看原图](models/Remy/cover.jpg?raw=true) |
-| [云鲸 J4 扫地机器人](models/J4/) | 基站、扫拖机构与回站动画 | [查看原图](models/J4/cover.jpg?raw=true) |
+| [拓竹 P2S Combo](models/P2S/) | 四卷耗材、控制屏与打印路径 | <img src="models/P2S/cover.jpg" width="230" alt="P2S 渲染图"> |
+| [西昊 S300 电竞椅](models/S300/) | 分区椅背、底盘与脚轮 | <img src="models/S300/cover.jpg" width="230" alt="S300 渲染图"> |
+| [Apex 带显示副屏的机械键盘](models/Apex/) | 宽屏、旋钮与金属外壳 | <img src="models/Apex/cover.jpg" width="230" alt="Apex 渲染图"> |
+| [泡泡玛特 DIMOO 小米](models/Remy/) | 厨师造型与迷你搭档 | <img src="models/Remy/cover.jpg" width="230" alt="Remy 渲染图"> |
+| [云鲸 J4 扫地机器人](models/J4/) | 基站、扫拖机构与回站动画 | <img src="models/J4/cover.jpg" width="230" alt="J4 渲染图"> |
 
 ## 01　拓竹 P2S Combo
 
