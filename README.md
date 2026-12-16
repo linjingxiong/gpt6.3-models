@@ -1,6 +1,6 @@
 # Blender 模型作品集
 
-五件三维作品，涵盖产品结构、运动演示和角色造型。封面长边均为 3840 像素。
+六件三维作品，涵盖产品结构、运动演示和角色造型。封面长边均为 3840 像素。
 
 ## 已实现的模型
 
@@ -11,6 +11,7 @@
 | [Apex 带显示副屏的机械键盘](models/Apex/) | 宽屏、旋钮与金属外壳 | <img src="models/Apex/cover.jpg" width="230" alt="Apex 渲染图"> |
 | [泡泡玛特 DIMOO 小米](models/Remy/) | 厨师造型与迷你搭档 | <img src="models/Remy/cover.jpg" width="230" alt="Remy 渲染图"> |
 | [云鲸 J4 扫地机器人](models/J4/) | 基站、扫拖机构与回站动画 | <img src="models/J4/cover.jpg" width="230" alt="J4 渲染图"> |
+| [大疆 Osmo Pocket 4](models/Pocket4/) | 三轴云台、旋转屏与镜头 | <img src="models/Pocket4/Hero.png" width="230" alt="Pocket 4 渲染图"> |
 
 ## 01　拓竹 P2S Combo
 
@@ -51,6 +52,14 @@
 机器人从基站驶出，沿三排路线清扫，转向后倒车回站。底部视图展示双旋转拖布、边刷与滚刷。
 
 [下载 Blender 工程](https://github.com/linjingxiong/gpt6.3-models/raw/refs/heads/main/models/J4/J4.blend)　 · 　[细节与使用说明](models/J4/)　 · 　[清扫动画](models/J4/J4.mp4?raw=true)
+
+## 06　大疆 Osmo Pocket 4
+
+[![大疆 Osmo Pocket 4](models/Pocket4/Hero.png)](models/Pocket4/Hero.png?raw=true)
+
+旋转屏从横向切换至竖向时，取景画面和图标随之调整。三轴云台可分别调节航向、横滚和俯仰。
+
+[下载 Blender 工程](https://github.com/linjingxiong/gpt6.3-models/raw/refs/heads/main/models/Pocket4/Pocket4.blend)　 · 　[细节与使用说明](models/Pocket4/)
 
 ---
 
